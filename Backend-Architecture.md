@@ -1,9 +1,7 @@
 # MoJEC Webservice Architecture
 
 # Purpose
-TODO: Soap? Rest?
-
-WIP: The MoJEC webservice provides a RESTful API which is used to call an Ant Script which runs a JUnit test script on provided Java programming hand-ins.
+The MoJEC webservice provides a RESTful API which is used to call an Ant Script which runs a JUnit test script on provided Java programming hand-ins.
 
 # Authentication
 An API-Key based authentication on API level is used to allow access only to the known Moodle Plugin and to prevent any oother unauthorized access.
